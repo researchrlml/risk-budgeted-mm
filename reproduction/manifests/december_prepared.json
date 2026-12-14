@@ -1,0 +1,52 @@
+{
+  "symbol": "ETHUSDT",
+  "capture": "20261210T192853Z_2c763af1",
+  "data_quality": {
+    "csv_partitions": [
+      "ethusdt_depth5_2026-12-10.csv",
+      "ethusdt_depth5_2026-12-11.csv",
+      "ethusdt_trades_2026-12-10.csv",
+      "ethusdt_trades_2026-12-11.csv"
+    ],
+    "depth_csv_rows": 856327,
+    "same_millisecond_snapshots_collapsed": 29196,
+    "cleaned_depth_rows": 827131,
+    "trade_rows": 2053676,
+    "depth_gaps_over_5000ms": 13,
+    "depth_connection_changes": 3,
+    "trade_id_gaps": 3,
+    "missing_trade_ids": 2027,
+    "unusable_states_near_trade_gaps_or_capture_edges": 49
+  },
+  "lookback_snapshots": 64,
+  "signal_warmup_ms": 600000,
+  "trade_clock": "receipt",
+  "feature_trade_offset_ms": 0,
+  "replay_trade_offset_ms": 0,
+  "signal_code_sha256": "6672779eaf3736b0121eadc4165799d81fbad11a5f245a975d339137153bbdae",
+  "signal_model_sha256": {
+    "10s": "2c27d83603cc335e1f80d96bbd18665cc1e186f87c7c0fe4e326dea2772fe76a",
+    "60s": "77b05a72e54e0cf090747b520131276df75a04b0cf2d7741acdfe1718b30e1e9",
+    "120s": "def93db9ae69a8141c00058df6d94bbce2b9b1b7eb73e53434814c6eeadfc4a8",
+    "300s": "d1e9ba77ae60b7bc60bc2feaace75943b358dd310da6dec75079d1359813a7c3"
+  },
+  "lightgbm_version": "4.6.0",
+  "tick_size": 0.01,
+  "signal_ready_states": 783673,
+  "pilot": {
+    "selection": "first continuous window after 600 seconds of continuous signal history",
+    "split": "december_pilot",
+    "segment_start_idx": 15,
+    "start_idx": 3514,
+    "buffered_end_idx": 18421,
+    "segment_start_ms": 1796930940002,
+    "start_ms": 1796931540014,
+    "target_end_ms": 1796933340014,
+    "buffered_end_ms": 1796933340924,
+    "duration_ms": 1800000,
+    "max_snapshot_gap_ms": 4397,
+    "trade_receipt_count": 39785,
+    "trade_receipt_minus_exchange_ms_median": 389.038,
+    "trade_receipt_minus_exchange_ms_p95": 3432.753399999999
+  }
+}
