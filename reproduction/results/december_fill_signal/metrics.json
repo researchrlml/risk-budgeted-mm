@@ -1,0 +1,270 @@
+{
+  "scope": "Frozen July models, scored on paused-before-decision December receipt-clock Pacing observations",
+  "fill_model_sha256": "c39abd8018481f82b59147d5942131e66b7267d4457bd74f35f4d9ede2b0d97a",
+  "horizon_decisions": 120,
+  "replay_integrity": [
+    {
+      "seed": 10801,
+      "episode": 0,
+      "start_idx": 3499,
+      "decision_count": 2921,
+      "logged_order_rows": 10615,
+      "filled_order_observations": 1643,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w01"
+    },
+    {
+      "seed": 10802,
+      "episode": 0,
+      "start_idx": 3499,
+      "decision_count": 2921,
+      "logged_order_rows": 12292,
+      "filled_order_observations": 798,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w01"
+    },
+    {
+      "seed": 10803,
+      "episode": 0,
+      "start_idx": 3499,
+      "decision_count": 2921,
+      "logged_order_rows": 10291,
+      "filled_order_observations": 613,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w01"
+    },
+    {
+      "seed": 10804,
+      "episode": 0,
+      "start_idx": 3499,
+      "decision_count": 2921,
+      "logged_order_rows": 10370,
+      "filled_order_observations": 1010,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w01"
+    },
+    {
+      "seed": 10805,
+      "episode": 0,
+      "start_idx": 3499,
+      "decision_count": 2921,
+      "logged_order_rows": 13100,
+      "filled_order_observations": 1422,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w01"
+    },
+    {
+      "seed": 10801,
+      "episode": 0,
+      "start_idx": 208941,
+      "decision_count": 3404,
+      "logged_order_rows": 12077,
+      "filled_order_observations": 1782,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w02"
+    },
+    {
+      "seed": 10802,
+      "episode": 0,
+      "start_idx": 208941,
+      "decision_count": 3404,
+      "logged_order_rows": 13670,
+      "filled_order_observations": 695,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w02"
+    },
+    {
+      "seed": 10803,
+      "episode": 0,
+      "start_idx": 208941,
+      "decision_count": 3404,
+      "logged_order_rows": 14845,
+      "filled_order_observations": 1548,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w02"
+    },
+    {
+      "seed": 10804,
+      "episode": 0,
+      "start_idx": 208941,
+      "decision_count": 3404,
+      "logged_order_rows": 12441,
+      "filled_order_observations": 1160,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w02"
+    },
+    {
+      "seed": 10805,
+      "episode": 0,
+      "start_idx": 208941,
+      "decision_count": 3404,
+      "logged_order_rows": 11281,
+      "filled_order_observations": 1147,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w02"
+    },
+    {
+      "seed": 10801,
+      "episode": 0,
+      "start_idx": 5932,
+      "decision_count": 3419,
+      "logged_order_rows": 15778,
+      "filled_order_observations": 2199,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w03"
+    },
+    {
+      "seed": 10802,
+      "episode": 0,
+      "start_idx": 5932,
+      "decision_count": 3419,
+      "logged_order_rows": 16306,
+      "filled_order_observations": 808,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w03"
+    },
+    {
+      "seed": 10803,
+      "episode": 0,
+      "start_idx": 5932,
+      "decision_count": 3419,
+      "logged_order_rows": 17397,
+      "filled_order_observations": 1506,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w03"
+    },
+    {
+      "seed": 10804,
+      "episode": 0,
+      "start_idx": 5932,
+      "decision_count": 3419,
+      "logged_order_rows": 15925,
+      "filled_order_observations": 1172,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w03"
+    },
+    {
+      "seed": 10805,
+      "episode": 0,
+      "start_idx": 5932,
+      "decision_count": 3419,
+      "logged_order_rows": 17087,
+      "filled_order_observations": 2240,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0,
+      "window": "w03"
+    }
+  ],
+  "segments": {
+    "all": {
+      "orders": 196012,
+      "metrics": {
+        "constant": {
+          "mse": 0.010057597436622994,
+          "mae": 0.01909386425883662,
+          "mean_prediction": 0.006136772213193602,
+          "mean_target": 0.013925262434176069
+        },
+        "without_queue": {
+          "mse": 0.009939949438988877,
+          "mae": 0.017440999687219953,
+          "mean_prediction": 0.004659578525442033,
+          "mean_target": 0.013925262434176069
+        },
+        "with_queue": {
+          "mse": 0.009898482012555977,
+          "mae": 0.017911368935181405,
+          "mean_prediction": 0.005407096248403783,
+          "mean_target": 0.013925262434176069
+        }
+      },
+      "mse_improvement_fraction_from_queue": 0.004171794503324722
+    },
+    "w01": {
+      "orders": 54385,
+      "metrics": {
+        "constant": {
+          "mse": 0.011402307609088643,
+          "mae": 0.021473472521516823,
+          "mean_prediction": 0.0061367722131936,
+          "mean_target": 0.01630376366788283
+        },
+        "without_queue": {
+          "mse": 0.011197512531923427,
+          "mae": 0.02029535462103963,
+          "mean_prediction": 0.005254680700083754,
+          "mean_target": 0.01630376366788283
+        },
+        "with_queue": {
+          "mse": 0.01127536328439531,
+          "mae": 0.021296073151090836,
+          "mean_prediction": 0.006555837771558022,
+          "mean_target": 0.01630376366788283
+        }
+      },
+      "mse_improvement_fraction_from_queue": -0.006952504161074513
+    },
+    "w02": {
+      "orders": 61674,
+      "metrics": {
+        "constant": {
+          "mse": 0.007041449578054565,
+          "mae": 0.01518933977579026,
+          "mean_prediction": 0.006136772213193602,
+          "mean_target": 0.010079557230594052
+        },
+        "without_queue": {
+          "mse": 0.006955584846998435,
+          "mae": 0.0126464825879517,
+          "mean_prediction": 0.003500221310971368,
+          "mean_target": 0.010079557230594052
+        },
+        "with_queue": {
+          "mse": 0.006840529324765319,
+          "mae": 0.012867714884644988,
+          "mean_prediction": 0.003983529499371653,
+          "mean_target": 0.010079557230594052
+        }
+      },
+      "mse_improvement_fraction_from_queue": 0.01654145909567417
+    },
+    "w03": {
+      "orders": 79953,
+      "metrics": {
+        "constant": {
+          "mse": 0.011667804020823815,
+          "mae": 0.02069729695873094,
+          "mean_prediction": 0.0061367722131936,
+          "mean_target": 0.015478380522626747
+        },
+        "without_queue": {
+          "mse": 0.011588140645938542,
+          "mae": 0.01946086447680636,
+          "mean_prediction": 0.00521961622511351,
+          "mean_target": 0.015478380522626747
+        },
+        "with_queue": {
+          "mse": 0.011520816122075787,
+          "mae": 0.019748519494555375,
+          "mean_prediction": 0.005779988873588898,
+          "mean_target": 0.015478380522626747
+        }
+      },
+      "mse_improvement_fraction_from_queue": 0.005809777937615168
+    }
+  }
+}
