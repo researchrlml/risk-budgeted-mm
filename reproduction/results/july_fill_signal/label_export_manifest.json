@@ -1,0 +1,270 @@
+{
+  "symbol": "ETHUSDT",
+  "method_digest": "df224d56ef450692b913e0d6bf8b122e718365821c23b5d4cd3f0788e020a38a",
+  "branch": "D3B_RESIDUAL_PACING",
+  "split": "train",
+  "trade_alignment_offset_ms": 191,
+  "label_horizon_decisions": 120,
+  "total_rows": 280091,
+  "complete_horizon_rows": 269557,
+  "checkpoint_sha256": {
+    "10801": "2cc5b9214caa9a24f87dbef461a5f022eab777da8f8e5aa4b6b312d86623dfd0",
+    "10802": "cb2ed9b731df6dd455b7bf467569f1a6adb25947f7d2e3c16fcd6518949491d3",
+    "10803": "5e9a26f83cf8bba5602e6741445ce543a0da2252726ab5fcd71401a60683eecf",
+    "10804": "8392b4e6894c0fe45a5741a728f60d417fad310ed5465ae4d7da645df2bdd7f7",
+    "10805": "2e2a9017e20d1d094efef104531dfb35e7a57d9ad02c1e6268fc1b2e4c2c234c"
+  },
+  "label": "Fraction of the order quantity live before the decision that fills over the next 120 decisions under the recorded policy. Cancelling an order ends its fill opportunity.",
+  "episodes": [
+    {
+      "seed": 10801,
+      "episode": 1,
+      "start_idx": 157506,
+      "decision_count": 3385,
+      "logged_order_rows": 8798,
+      "filled_order_observations": 233,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10801,
+      "episode": 2,
+      "start_idx": 306016,
+      "decision_count": 3369,
+      "logged_order_rows": 14241,
+      "filled_order_observations": 293,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10801,
+      "episode": 3,
+      "start_idx": 539558,
+      "decision_count": 3253,
+      "logged_order_rows": 10704,
+      "filled_order_observations": 247,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10801,
+      "episode": 4,
+      "start_idx": 482997,
+      "decision_count": 3255,
+      "logged_order_rows": 13167,
+      "filled_order_observations": 1029,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10801,
+      "episode": 5,
+      "start_idx": 341823,
+      "decision_count": 3363,
+      "logged_order_rows": 12799,
+      "filled_order_observations": 317,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10802,
+      "episode": 1,
+      "start_idx": 459477,
+      "decision_count": 3295,
+      "logged_order_rows": 9627,
+      "filled_order_observations": 506,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10802,
+      "episode": 2,
+      "start_idx": 443215,
+      "decision_count": 3324,
+      "logged_order_rows": 9815,
+      "filled_order_observations": 447,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10802,
+      "episode": 3,
+      "start_idx": 509423,
+      "decision_count": 3203,
+      "logged_order_rows": 10636,
+      "filled_order_observations": 370,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10802,
+      "episode": 4,
+      "start_idx": 575969,
+      "decision_count": 3250,
+      "logged_order_rows": 6511,
+      "filled_order_observations": 243,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10802,
+      "episode": 5,
+      "start_idx": 377160,
+      "decision_count": 3309,
+      "logged_order_rows": 8848,
+      "filled_order_observations": 431,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10803,
+      "episode": 1,
+      "start_idx": 294116,
+      "decision_count": 3354,
+      "logged_order_rows": 14485,
+      "filled_order_observations": 1012,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10803,
+      "episode": 2,
+      "start_idx": 394283,
+      "decision_count": 3293,
+      "logged_order_rows": 10611,
+      "filled_order_observations": 561,
+      "max_abs_reward_error": 2.9103830456733704e-11,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10803,
+      "episode": 3,
+      "start_idx": 510909,
+      "decision_count": 3203,
+      "logged_order_rows": 12535,
+      "filled_order_observations": 683,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10803,
+      "episode": 4,
+      "start_idx": 559591,
+      "decision_count": 3273,
+      "logged_order_rows": 12462,
+      "filled_order_observations": 409,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10803,
+      "episode": 5,
+      "start_idx": 486347,
+      "decision_count": 3251,
+      "logged_order_rows": 11834,
+      "filled_order_observations": 575,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10804,
+      "episode": 1,
+      "start_idx": 389749,
+      "decision_count": 3275,
+      "logged_order_rows": 10978,
+      "filled_order_observations": 600,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10804,
+      "episode": 2,
+      "start_idx": 322018,
+      "decision_count": 3364,
+      "logged_order_rows": 11035,
+      "filled_order_observations": 382,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10804,
+      "episode": 3,
+      "start_idx": 412556,
+      "decision_count": 3292,
+      "logged_order_rows": 10406,
+      "filled_order_observations": 276,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10804,
+      "episode": 4,
+      "start_idx": 342926,
+      "decision_count": 3364,
+      "logged_order_rows": 10805,
+      "filled_order_observations": 368,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10804,
+      "episode": 5,
+      "start_idx": 512914,
+      "decision_count": 3205,
+      "logged_order_rows": 11557,
+      "filled_order_observations": 507,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10805,
+      "episode": 1,
+      "start_idx": 174668,
+      "decision_count": 3377,
+      "logged_order_rows": 13262,
+      "filled_order_observations": 542,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10805,
+      "episode": 2,
+      "start_idx": 345028,
+      "decision_count": 3359,
+      "logged_order_rows": 12268,
+      "filled_order_observations": 197,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10805,
+      "episode": 3,
+      "start_idx": 578953,
+      "decision_count": 3251,
+      "logged_order_rows": 7000,
+      "filled_order_observations": 368,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10805,
+      "episode": 4,
+      "start_idx": 314885,
+      "decision_count": 3369,
+      "logged_order_rows": 13201,
+      "filled_order_observations": 978,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    },
+    {
+      "seed": 10805,
+      "episode": 5,
+      "start_idx": 415785,
+      "decision_count": 3286,
+      "logged_order_rows": 12506,
+      "filled_order_observations": 471,
+      "max_abs_reward_error": 0.0,
+      "max_abs_cost_error": 0.0
+    }
+  ]
+}
