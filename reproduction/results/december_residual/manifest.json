@@ -1,0 +1,102 @@
+{
+  "capture": "20261210T192853Z_2c763af1",
+  "symbol": "ETHUSDT",
+  "selection": "First complete eligible 30-minute window in each equal time interval of the capture",
+  "trade_clock": "receipt",
+  "feature_trade_offset_ms": 0,
+  "replay_trade_offset_ms": 0,
+  "signal_model_sha256": {
+    "10s": "2c27d83603cc335e1f80d96bbd18665cc1e186f87c7c0fe4e326dea2772fe76a",
+    "60s": "77b05a72e54e0cf090747b520131276df75a04b0cf2d7741acdfe1718b30e1e9",
+    "120s": "def93db9ae69a8141c00058df6d94bbce2b9b1b7eb73e53434814c6eeadfc4a8",
+    "300s": "d1e9ba77ae60b7bc60bc2feaace75943b358dd310da6dec75079d1359813a7c3"
+  },
+  "method_digest": "df224d56ef450692b913e0d6bf8b122e718365821c23b5d4cd3f0788e020a38a",
+  "budget": 1.2142215137929977,
+  "torch_version": "2.9.1",
+  "device": "CPU",
+  "seeds": [
+    10801,
+    10802,
+    10803,
+    10804,
+    10805
+  ],
+  "checkpoint_sha256": {
+    "10801": {
+      "D3A_K4_CONTINUATION": "05a15c26d0570283283870d9ec9e9743e756f4e7b7ed9f548b972743d489d45b",
+      "D3B_RESIDUAL_PACING": "2cc5b9214caa9a24f87dbef461a5f022eab777da8f8e5aa4b6b312d86623dfd0",
+      "D3C_FILL_AWARE_ANTI_WINDUP": "3742be044607020c607dc32f197f2f039b8bd378d8b2ff1317fdc6c21c7bba33"
+    },
+    "10802": {
+      "D3A_K4_CONTINUATION": "3a3e3a316faad8536c0323971949480645e0ad5158f52f51e0eb0598fe333907",
+      "D3B_RESIDUAL_PACING": "cb2ed9b731df6dd455b7bf467569f1a6adb25947f7d2e3c16fcd6518949491d3",
+      "D3C_FILL_AWARE_ANTI_WINDUP": "2823e282b55e76a1fa8fceacf82beb3aff25e695cf58a576229b373c7e584df4"
+    },
+    "10803": {
+      "D3A_K4_CONTINUATION": "e83820e703ca6c8585816c7408346b5edcdb4f66efe8b5efb85113b12dab36fe",
+      "D3B_RESIDUAL_PACING": "5e9a26f83cf8bba5602e6741445ce543a0da2252726ab5fcd71401a60683eecf",
+      "D3C_FILL_AWARE_ANTI_WINDUP": "7c464d7db3f222fe112820579526048bd0c29d97898e9de7407768736f4584f4"
+    },
+    "10804": {
+      "D3A_K4_CONTINUATION": "b250137e1669a8fd34bf990dd5837be193f3a27dbcfaff78efbda09a42e8ccde",
+      "D3B_RESIDUAL_PACING": "8392b4e6894c0fe45a5741a728f60d417fad310ed5465ae4d7da645df2bdd7f7",
+      "D3C_FILL_AWARE_ANTI_WINDUP": "7a482eb5a1f60664f9661fb60f822bb1b926c0bb99a90e8dd392826322df308f"
+    },
+    "10805": {
+      "D3A_K4_CONTINUATION": "712e7a4101ebf082fd0381ec433c6cb9ccaf8a3d9365d0ccb973f91081b22a7c",
+      "D3B_RESIDUAL_PACING": "2e2a9017e20d1d094efef104531dfb35e7a57d9ad02c1e6268fc1b2e4c2c234c",
+      "D3C_FILL_AWARE_ANTI_WINDUP": "f44c5cc160bc782f61037720eb5dc0e9a056bf9f0674fb0f7e6e11f2ad4cca71"
+    }
+  },
+  "windows": [
+    {
+      "window": "w01",
+      "start_msk": "2026-12-10T22:39:00.014000+03:00",
+      "target_end_msk": "2026-12-10T23:09:00.014000+03:00",
+      "pilot": {
+        "split": "december_pilot",
+        "duration_ms": 1800000,
+        "segment_start_idx": 15,
+        "start_idx": 3514,
+        "buffered_end_idx": 18421,
+        "segment_start_ms": 1796930940002,
+        "start_ms": 1796931540014,
+        "target_end_ms": 1796933340014,
+        "buffered_end_ms": 1796933340924
+      }
+    },
+    {
+      "window": "w02",
+      "start_msk": "2026-12-11T06:28:57.157000+03:00",
+      "target_end_msk": "2026-12-11T06:58:57.157000+03:00",
+      "pilot": {
+        "split": "december_pilot",
+        "duration_ms": 1800000,
+        "segment_start_idx": 65869,
+        "start_idx": 274810,
+        "buffered_end_idx": 292743,
+        "segment_start_ms": 1796938580434,
+        "start_ms": 1796959737157,
+        "target_end_ms": 1796961537157,
+        "buffered_end_ms": 1796961537323
+      }
+    },
+    {
+      "window": "w03",
+      "start_msk": "2026-12-11T15:04:41.202000+03:00",
+      "target_end_msk": "2026-12-11T15:34:41.202000+03:00",
+      "pilot": {
+        "split": "december_pilot",
+        "duration_ms": 1800000,
+        "segment_start_idx": 573797,
+        "start_idx": 579729,
+        "buffered_end_idx": 597417,
+        "segment_start_ms": 1796990081108,
+        "start_ms": 1796990681202,
+        "target_end_ms": 1796992481202,
+        "buffered_end_ms": 1796992481309
+      }
+    }
+  ]
+}
