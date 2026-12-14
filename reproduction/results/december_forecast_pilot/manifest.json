@@ -1,0 +1,69 @@
+{
+  "scope": "exploratory D4 intervention on the previously examined December receipt-clock windows",
+  "actor_checkpoint_label": "D3B_RESIDUAL_PACING",
+  "actor_training": "original D3 Pacing; no new policy training",
+  "controller": "D3 residual controller; alarm is continuous worst-direction expected exposure from outstanding orders divided by the risk budget",
+  "same_actor_in_both_D4_arms": true,
+  "zero_signal_reproduces_pacing_pilot": true,
+  "ref": "../december_residual",
+  "july_calibration": "../july_fill_signal",
+  "fill_model_sha256": "c39abd8018481f82b59147d5942131e66b7267d4457bd74f35f4d9ede2b0d97a",
+  "budget": 1.2142215137929977,
+  "windows": [
+    {
+      "window": "w01",
+      "start_msk": "2026-12-10T22:39:00.014000+03:00",
+      "target_end_msk": "2026-12-10T23:09:00.014000+03:00",
+      "pilot": {
+        "split": "december_pilot",
+        "duration_ms": 1800000,
+        "segment_start_idx": 15,
+        "start_idx": 3514,
+        "buffered_end_idx": 18421,
+        "segment_start_ms": 1796930940002,
+        "start_ms": 1796931540014,
+        "target_end_ms": 1796933340014,
+        "buffered_end_ms": 1796933340924
+      }
+    },
+    {
+      "window": "w02",
+      "start_msk": "2026-12-11T06:28:57.157000+03:00",
+      "target_end_msk": "2026-12-11T06:58:57.157000+03:00",
+      "pilot": {
+        "split": "december_pilot",
+        "duration_ms": 1800000,
+        "segment_start_idx": 65869,
+        "start_idx": 274810,
+        "buffered_end_idx": 292743,
+        "segment_start_ms": 1796938580434,
+        "start_ms": 1796959737157,
+        "target_end_ms": 1796961537157,
+        "buffered_end_ms": 1796961537323
+      }
+    },
+    {
+      "window": "w03",
+      "start_msk": "2026-12-11T15:04:41.202000+03:00",
+      "target_end_msk": "2026-12-11T15:34:41.202000+03:00",
+      "pilot": {
+        "split": "december_pilot",
+        "duration_ms": 1800000,
+        "segment_start_idx": 573797,
+        "start_idx": 579729,
+        "buffered_end_idx": 597417,
+        "segment_start_ms": 1796990081108,
+        "start_ms": 1796990681202,
+        "target_end_ms": 1796992481202,
+        "buffered_end_ms": 1796992481309
+      }
+    }
+  ],
+  "seeds": [
+    10801,
+    10802,
+    10803,
+    10804,
+    10805
+  ]
+}
